@@ -1,0 +1,54 @@
+/* Pages Styles*/
+.page {
+  min-height: 100vh;
+  background-color: #f0fff0; /* light greenish background */
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #34495e;
+}
+
+.breadcrumb {
+  background: transparent !important;
+  font-weight: 500;
+  font-size: 1rem;
+  color: limegreen;
+}
+
+.breadcrumb-item.active {
+  color: #34495e;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: limegreen; 
+  text-transform: uppercase;
+  letter-spacing: 0cap;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  cursor: pointer;
+
+}
+.add-btn {
+  background-color: limegreen !important; /* changed to lime green */
+  border: none !important;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  color: white; /* optional, makes text visible on lime green */
+}
+
+.add-btn:hover {
+  background-color: #32cd32 !important; /* slightly darker lime green on hover */
+  transform: scale(1.05);
+}
+
+.table {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}

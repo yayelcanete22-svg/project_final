@@ -1,0 +1,63 @@
+.dashboard-container {
+    background-color: #f0fff0; /* Mint background */
+    min-height: 100vh;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-title {
+    color: #2e7d32;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.stat-card p {
+    color: #666;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.icon-circle {
+    font-size: 2.5rem;
+    background: #ffffff;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Card Specific Colors */
+.patient-card { background-color: #e8f5e9; border-bottom: 5px solid #4caf50; }
+.doctor-card { background-color: #e3f2fd; border-bottom: 5px solid #2196f3; }
+.appointment-card { background-color: #fff3e0; border-bottom: 5px solid #ff9800; }
+.record-card { background-color: #f3e5f5; border-bottom: 5px solid #9c27b0; }
+.medication-card { background-color: #ffebee; border-bottom: 5px solid #f44336; }
+
+.error-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
